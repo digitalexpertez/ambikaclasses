@@ -62,6 +62,10 @@ app.get("/api/review-config", (_request, response) => {
   response.json({ googleReviewUrl: process.env.GOOGLE_REVIEW_URL || "" });
 });
 
+app.get("/ambica-logo.jpg", (_request, response) => {
+  response.sendFile(path.join(__dirname, "ambica logo.jpg.jpeg"));
+});
+
 app.get("/api/review-keywords", (request, response) => {
   const ambicaKeywords = [
     "Teaching Quality",
